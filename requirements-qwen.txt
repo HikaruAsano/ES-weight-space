@@ -1,0 +1,11 @@
+# Choose a PyTorch wheel for the compute node's CUDA runtime first.
+torch>=2.3
+transformers>=4.46,<5
+datasets>=3,<5
+
+# IFEval also needs the upstream evaluator on PYTHONPATH and NLTK data.
+# See docs/qwen.md. These four packages are optional for GSM8K alone.
+absl-py
+immutabledict
+langdetect
+nltk>=3.9
