@@ -1,0 +1,54 @@
+{
+  "scope": "synthetic only, no language model or external service",
+  "command": "python3 -B pilot.py compare --seed 0 --seeds 32 --target 0.80",
+  "python": "3.15.0",
+  "metrics": {
+    "task": "synthetic_block_quadratic",
+    "first_seed": 0,
+    "seeds": 32,
+    "target": 0.8,
+    "evaluations_per_run": 793,
+    "results": {
+      "uniform": {
+        "mean_final": 0.8502473421553438,
+        "mean_over_steps": 0.626850573077811,
+        "delta_vs_uniform": 0.0,
+        "paired_se": 0.0,
+        "reached_fraction": 1.0,
+        "restricted_mean_evaluations": 593.96875,
+        "evaluations_delta_vs_uniform": 0,
+        "evaluations_paired_se": 0.0
+      },
+      "score_only": {
+        "mean_final": 0.8359741784582859,
+        "mean_over_steps": 0.6123844334185604,
+        "delta_vs_uniform": -0.014273163697057934,
+        "paired_se": 0.0012285113213043068,
+        "reached_fraction": 1.0,
+        "restricted_mean_evaluations": 639.34375,
+        "evaluations_delta_vs_uniform": 45.375,
+        "evaluations_paired_se": 5.880488170979706
+      },
+      "weight_stats": {
+        "mean_final": 0.8563419805041633,
+        "mean_over_steps": 0.6402199477940822,
+        "delta_vs_uniform": 0.006094638348819494,
+        "paired_se": 0.0016240222942899042,
+        "reached_fraction": 1.0,
+        "restricted_mean_evaluations": 573.34375,
+        "evaluations_delta_vs_uniform": -20.625,
+        "evaluations_paired_se": 5.880488170979706
+      },
+      "shuffled": {
+        "mean_final": 0.8261631791369861,
+        "mean_over_steps": 0.6011269979244953,
+        "delta_vs_uniform": -0.024084163018357703,
+        "paired_se": 0.0026704426291693567,
+        "reached_fraction": 0.96875,
+        "restricted_mean_evaluations": 680.59375,
+        "evaluations_delta_vs_uniform": 86.625,
+        "evaluations_paired_se": 11.260277563472918
+      }
+    }
+  }
+}
